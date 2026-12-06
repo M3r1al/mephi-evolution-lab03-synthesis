@@ -1,0 +1,6 @@
+{
+  "title": "Маршрут доставки по трём критериям", "first_seed": 2601, "runs": 20, "minimize": true,
+  "methods": {"nsga": "NSGA-II", "weighted": "Три взвешенные суммы"},
+  "population": 48, "generations": 24, "crossover": 0.9, "mutation": 0.35,
+  "weights": [[0.8,0.1,0.1],[0.1,0.8,0.1],[0.1,0.1,0.8]]
+}
